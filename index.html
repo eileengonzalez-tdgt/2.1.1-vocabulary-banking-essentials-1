@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>2.1.1 Vocabulary | Banking Essentials 1 | 10W</title>
+<!-- Custom Styles for Flipcards & Print formatting -->
+<style>
+        /* Helvetica is loaded from the user device or an appropriately licensed webfont. */
+        
+        body {
+            font-family: 'Helvetica Now', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #f3f3f3;
+            color: #2a2c2e;
+        }
+
+        /* Perspective for 3D flip card effect */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        
+        .transform-style-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        /* Print Media Styles */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            .print-only {
+                display: block !important;
+            }
+            body {
+                background: white;
+                color: black;
+            }
+            .step-section {
+                display: block !important;
+                page-break-after: always;
+            }
+            .shadow-lg, .shadow-md, .shadow-sm {
+                box-shadow: none !important;
+                border: 1px solid #cbd5e1;
+            }
+        }
+
+        .step-section {
+            display: none;
+        }
+
+        .step-section.active {
+            display: block;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        :root { --subject: #4b286d; --subject-light: #dbd0e2; --ink: #2a2c2e; }
+        /* Master header: deep purple with light-purple controls */
+        .master-header { background:#4b286d !important; color:#ffffff !important; }
+        .master-header h1 { color:#ffffff !important; }
+        .master-header .brand-badge { background:#dbd0e2 !important; color:#4b286d !important; }
+        .master-header .header-meta { color:#e0cdf4 !important; }
+        .master-tabs { background:#dbd0e2 !important; border-color:#ad96bd !important; }
+        .master-tabs .nav-tab:not(.bg-brand-600) { color:#2a2c2e !important; }
+        .master-tabs .nav-tab:not(.bg-brand-600):hover { background:#c8b9d3 !important; color:#2a2c2e !important; }
+        .master-tabs .nav-tab.bg-brand-600 { background:#4b286d !important; color:#fff !important; }
+        .master-header button.bg-brand-600 { background:#dbd0e2 !important; color:#4b286d !important; }
+        .master-header button.bg-brand-600:hover { background:#c8b9d3 !important; }
+        .key-accuracy-rule { background:#f9f1ff !important; border-left-color:#8968a0 !important; color:#4b286d !important; }
+
+        html { font-size: 16px; }
+        body, button, input, textarea, select { font-family: 'Helvetica Now', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+        button { font-size: 15px; font-weight: 600; }
+        main h2 { font-size: 28px; line-height: 1.25; font-weight: 700; }
+        main h3 { font-size: 22px; line-height: 1.3; font-weight: 600; }
+        main p { line-height: 1.6; }
+        main .text-xs { font-size: 14px; }
+        main .text-sm { font-size: 16px; }
+        main .text-base { font-size: 16px; }
+        main .text-lg { font-size: 18px; }
+        main input, main textarea, main select { background: #fff; color: #2a2c2e; font-size: 16px; }
+        main input:focus, main textarea:focus, main select:focus { outline: 2px solid var(--subject); outline-offset: 2px; }
+        .nav-tab { font-size: 14px; }
+        .nav-tab:focus-visible, button:focus-visible { outline: 3px solid #ad96bd; outline-offset: 2px; }
+        .master-bottom-nav { display:flex; align-items:center; justify-content:space-between; gap:16px; max-width:1152px; margin:0 auto 20px; padding:12px 20px; }
+        .master-bottom-nav button { background:var(--subject); color:white; padding:11px 20px; border-radius:9px; }
+        .master-bottom-nav button:disabled { background:#d9d9d9; color:#54595f; cursor:not-allowed; }
+        #section-progress-label { color:#e2e2e2; font-size:12px; margin-left:12px; white-space:nowrap; }
+        @media (max-width: 768px) { main h2 {font-size:25px;} main h3 {font-size:20px;} .master-bottom-nav {padding:12px;} }
+        @media print { .master-bottom-nav {display:none!important;} .step-section {break-after:auto;page-break-after:auto;} }
+    </style>
+<style>
+main .text-brand-600 {color:#4b286d!important} main .text-brand-800{color:#4b286d!important}
+main .bg-brand-600{background-color:#4b286d!important} main .bg-brand-100{background-color:#dbd0e2!important}
+main .bg-brand-50{background-color:#f9f1ff!important} main .border-brand-200{border-color:#dbd0e2!important}
+#cards-container .text-brand-600,#dialogue-lines-container strong{color:#4b286d!important}
+.word-tile{border:1px solid #ad96bd;background:#f9f1ff;color:#4b286d;border-radius:9px;padding:9px 12px;font-weight:600;cursor:pointer}
+.word-tile:disabled{opacity:.35;cursor:default}.answer-tile{background:#dbd0e2;color:#4b286d}
+</style>
+<style>#scrabble-game button:focus-visible{outline:3px solid #8968a0;outline-offset:2px}#scrabble-game button:disabled{cursor:default}#scrabble-game .min-h-16{min-height:4rem} @media print{#scrabble-game button{display:none}}</style><style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;flex-direction:column}button{cursor:pointer;border:0}button:disabled{cursor:default;opacity:.5}.master-header{position:sticky;top:0;z-index:50}.master-header>div:first-child{max-width:1280px;margin:auto;padding:0 24px}.master-header .h-16{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}.master-header .space-x-3{display:flex;align-items:center;gap:12px}.brand-badge{padding:10px;border-radius:8px;font-weight:bold}.master-header h1{font-size:18px;margin:0}.header-meta{font-size:12px;margin:4px 0}.master-header button{padding:9px;border-radius:8px}.master-header svg{width:16px;height:16px;vertical-align:middle}.master-tabs{overflow:auto}.master-tabs>div{display:flex;gap:12px;padding:12px 24px;max-width:1280px;margin:auto;white-space:nowrap}.nav-tab{padding:9px 16px;border-radius:6px;background:transparent}.nav-tab.bg-brand-600{background:#4b286d;color:white}#progress-track{height:6px;background:#ad96bd}#progress-bar{height:100%;background:#8968a0}main{width:min(1152px,100%);margin:auto;padding:24px;flex:1}.panel{background:white;border:1px solid #ddd;border-radius:16px;padding:clamp(16px,3vw,32px);box-shadow:0 2px 5px #00000008}.eyebrow{color:#4b286d;font-size:13px;font-weight:bold;letter-spacing:1px;text-transform:uppercase}.heading{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:18px}.heading h2{margin:6px 0}.time{background:#f9f1ff;color:#4b286d;border:1px solid #dbd0e2;padding:8px 14px;border-radius:20px;white-space:nowrap}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.tile,.soft{background:#f9f1ff;border:1px solid #dbd0e2;border-radius:12px;padding:16px;color:#4b286d}.tile{text-align:left}.tile:hover{background:#dbd0e2}.primary,.secondary{padding:10px 15px;border-radius:8px;margin:4px 4px 4px 0}.primary{background:#4b286d;color:white}.secondary{background:#dbd0e2;color:#4b286d}.dark{background:#4b286d;color:white;border-radius:12px;padding:22px}.dark h3{color:white}.amount{font-size:30px;font-weight:bold}.muted{color:#666;font-size:14px}.feedback{min-height:22px;font-weight:bold;color:#4b286d}.good{color:#21733c}.bad{color:#a12828}input,textarea,select{border:1px solid #ad96bd;border-radius:8px;padding:10px;max-width:100%;font:inherit}textarea{width:100%;min-height:75px}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px;border-bottom:1px solid #dbd0e2}th{background:#f9f1ff;color:#4b286d}.num{text-align:right;font-variant-numeric:tabular-nums}.cardflip{min-height:190px;width:100%;text-align:center;background:#4b286d;color:white;border-radius:12px;padding:18px}.cardflip.flipped{background:#f9f1ff;color:#4b286d;border:1px solid #dbd0e2}.cardflip strong{display:block;font-size:22px;margin:10px 0}.cardflip small{display:block;margin:8px 0}.task{border:1px solid #dbd0e2;border-radius:12px;padding:16px;margin:12px 0}.timer{font-size:30px;font-weight:bold;color:#4b286d;font-variant-numeric:tabular-nums}.check{display:block;margin:10px 0}footer{background:#2a2c2e;color:#ddd;text-align:center;padding:18px;font-size:13px}footer p{margin:5px}.master-bottom-nav{width:100%}@media(max-width:600px){main{padding:12px}.header-meta{font-size:10px}.master-header h1{font-size:15px}td,th{padding:7px}.heading{gap:8px}}@media print{.step-section{display:block!important}.panel{break-inside:auto}.no-print{display:none!important}}</style><style>html,body{margin:0;padding:0;background:#f3f3f3;width:100%;} .master-header,.master-tabs,footer{border-left:0!important;border-right:0!important} .portal-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.portal-controls input{width:150px}.rolebox{margin:12px 0}.rolebox summary{cursor:pointer;font-weight:bold;color:#4b286d;padding:12px}.rolebox[open] summary{border-bottom:1px solid #dbd0e2}</style></head>
+<body class="min-h-screen flex flex-col">
+<!-- TOP HEADER & NAVIGATION -->
+<header class="master-header bg-[#4b286d] text-white sticky top-0 z-50 shadow-md no-print">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<!-- Branding -->
+<div class="flex items-center space-x-3">
+<div class="brand-badge bg-[#dbd0e2] text-[#4b286d] font-bold p-2 rounded-lg text-sm tracking-wide">
+                        10W
+                    </div>
+<div>
+<h1 class="font-bold text-lg leading-tight">Lesson 2.1.1: Banking Essentials 1</h1>
+<p class="header-meta text-xs font-medium text-[#e0cdf4]">10 Week English Program · Week 2 · Day 1 · Vocabulary · CEFR A2–B1 · 60 min</p>
+</div>
+</div>
+<!-- Print & Export Action -->
+<button class="flex items-center gap-2 bg-brand-600 hover:bg-brand-500 text-white text-xs sm:text-sm font-semibold py-2 px-3 sm:px-4 rounded-lg transition-colors" onclick="window.print()">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span class="hidden sm:inline">Print / Save PDF</span>
+</button>
+</div>
+</div>
+<!-- Progress Bar -->
+<div aria-label="Lesson section progress" aria-valuemax="7" aria-valuemin="0" aria-valuenow="1" class="w-full bg-[#ad96bd] h-1.5" id="progress-track" role="progressbar">
+<div class="bg-brand-500 h-full transition-all duration-300" id="progress-bar" style="width:14.2857%"></div>
+</div>
+<!-- Navigation Tabs -->
+<nav class="master-tabs bg-[#dbd0e2] border-t border-[#ad96bd] overflow-x-auto">
+<div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8 flex gap-3 sm:gap-5 py-3 text-xs sm:text-sm whitespace-nowrap">
+<button class="nav-tab px-4 py-2 rounded-md font-medium text-white bg-brand-600" id="tab-0" onclick="switchStep(0)">Overview</button>
+<button class="nav-tab px-4 py-2 rounded-md font-medium text-slate-300 hover:text-white hover:bg-slate-700" id="tab-1" onclick="switchStep(1)">1. Encounter</button>
+<button class="nav-tab px-4 py-2 rounded-md font-medium text-slate-300 hover:text-white hover:bg-slate-700" id="tab-2" onclick="switchStep(2)">2. Clarify</button>
+<button class="nav-tab px-4 py-2 rounded-md font-medium text-slate-300 hover:text-white hover:bg-slate-700" id="tab-3" onclick="switchStep(3)">3. Remember</button>
+<button class="nav-tab px-4 py-2 rounded-md font-medium text-slate-300 hover:text-white hover:bg-slate-700" id="tab-4" onclick="switchStep(4)">4. Internalize</button>
+<button class="nav-tab px-4 py-2 rounded-md font-medium text-slate-300 hover:text-white hover:bg-slate-700" id="tab-5" onclick="switchStep(5)">5. Fluent Use</button>
+<button class="nav-tab px-4 py-2 rounded-md font-medium text-slate-300 hover:text-white hover:bg-slate-700" id="tab-6" onclick="switchStep(6)">6. Final Reflection</button>
+</div>
+</nav>
+</header>
+<!-- MAIN CONTAINER -->
+<main><section class="step-section active" id="step-0"><div class="panel"><div class="heading"><div><div class="eyebrow">Lesson overview</div><h2>Banking Essentials 1</h2></div></div><div class="dark"><h3>Understanding Bank Accounts & Everyday Transactions</h3><p>Learn to identify common banking products, understand basic transactions and explain account activity in clear English.</p></div><h3>Lesson goals</h3><p>By the end of this lesson, you will be able to:</p><div class="grid"><div class="soft"><b>01 · Identify banking products</b><p>Distinguish checking and savings accounts and explain their purposes.</p></div><div class="soft"><b>02 · Describe transactions</b><p>Use deposit, withdrawal, transfer and direct deposit accurately.</p></div><div class="soft"><b>03 · Read account information</b><p>Identify balances, fees and transactions in a bank statement.</p></div><div class="soft"><b>04 · Communicate with customers</b><p>Answer basic banking questions using clear, professional English.</p></div></div><p class="muted">A2+ → B1 · 60 minutes · All account information is fictional. No personal banking details are required.</p><button class="primary" onclick="switchStep(1)">Start lesson →</button></div></section><section class="step-section " id="step-1"><div class="panel"><div class="heading"><div><div class="eyebrow">Encounter</div><h2>Unlock Your Bank Account</h2></div><span class=time>8 min</span></div><p>Complete three missions in this simulated banking portal. Choose the right tool, enter the requested amount and observe how your balance changes.</p><div class="dark"><b>▣ Everyday Bank</b><p>Welcome back, Alex!</p><small>Total account balance</small><div class="amount" id="totalbank">$2,450.75</div></div><div class="grid" style="margin:14px 0"><div class="soft">Checking · ••4821<div class="amount" id="checkingbank">$850.75</div></div><div class="soft">Savings · ••9072<div class="amount" id="savingbank">$1,600.00</div></div></div><div id="mission" class="task"></div><div id="tools" class="grid"></div><div id="toolinfo" class="soft" style="margin-top:14px" aria-live="polite"></div><h3>Recent activity</h3><div id="banklog" class="soft">No new transactions.</div><button class="secondary" onclick="resetMission()">Restart missions</button></div></section><section class="step-section " id="step-2"><div class="panel"><div class="heading"><div><div class="eyebrow">Clarify</div><h2>The Banking Vocabulary Lab</h2></div><span class=time>15 min</span></div><p>Flip each card to discover its meaning, natural collocation and example. Say the example aloud, then create your own.</p><div id="vocab"></div><h3>Vocabulary Clinic</h3><div class="grid"><div class="soft"><b>Deposit +$100</b><p>Money goes into an account.</p></div><div class="soft"><b>Withdrawal −$100</b><p>Money comes out of an account.</p></div><div class="soft"><b>Checking account</b><p>Everyday spending and payments.</p></div><div class="soft"><b>Savings account</b><p>Money for future goals.</p></div></div><p><b>Say:</b> withdraw money (not retire money); savings account (not save account); transfer money <b>to</b> an account; withdraw money <b>from</b> an account.</p></div></section><section class="step-section " id="step-3"><div class="panel"><div class="heading"><div><div class="eyebrow">Remember</div><h2>Transaction Detective</h2></div><span class=time>10 min</span></div><p>Identify each transaction or banking concept by typing the correct term. Check your answers, then complete the collocation challenge.</p><div class="soft">Opening checking balance <div class="amount">$500.00</div></div><div id="detective"></div><button class="primary" onclick="checkTx()">Check transactions</button><button class="secondary" onclick="renderTx()">Restart</button><div id="txscore" class="feedback" aria-live="polite"></div><h3>Build the banking expression</h3><p>Select a word tile to complete each sentence. Tiles are shuffled.</p><div id="cloze"></div><button class="primary" onclick="checkCloze()">Check expressions</button><button class="secondary" onclick="renderCloze()">Restart</button><div id="clozescore" class="feedback" aria-live="polite"></div></div></section><section class="step-section " id="step-4"><div class="panel"><div class="heading"><div><div class="eyebrow">Internalize</div><h2>The Right Account for the Right Person</h2></div><span class=time>12 min</span></div><p>Work in groups of three or four. Discuss each profile, agree on suitable banking services and explain why. Everyone must contribute.</p><div class="grid"><div class="soft"><h3 style="color:#4B286D !important">01 · Daniel</h3><p>Daniel has started a new job. His employer pays him electronically every two weeks. He needs to pay rent, buy groceries and withdraw cash regularly.</p></div><div class="soft"><h3 style="color:#4B286D !important">02 · Emma</h3><p>Emma wants to save $2,000 for university. She wants to keep that money separate from everyday spending and add $150 every month.</p></div><div class="soft"><h3 style="color:#4B286D !important">03 · Marcus</h3><p>Marcus has two accounts. He wants to move money between them, make purchases and review monthly transactions without visiting a branch.</p></div></div><div class="task"><b>For each profile, discuss:</b><p>What does this person need? Which account or service fits? How would they use it? Why is it suitable?</p><p>Use at least five target terms per profile. Share your recommendations orally; do not write a script.</p><details><summary>Language support</summary><p>We recommend… because… / This account allows… / They can set up… / They can use… to…</p></details></div><div class="soft"><b>Group discussion timer</b><div class="timer" id="timer4">12:00</div><button class="primary" onclick="start(4)">Start</button><button class="secondary" onclick="pause(4)">Pause</button><button class="secondary" onclick="reset(4)">Reset</button></div></div></section><section class="step-section " id="step-5"><div class="panel"><div class="heading"><div><div class="eyebrow">Fluent Use</div><h2>Behind the Balance</h2></div><span class=time>10 min</span></div><p>Work in pairs. Student A opens the client card; Student B opens the banking portal. Keep your own screen private. Ask and answer all questions aloud using the account information. In Round 2, switch roles and use a different account. Allow four minutes per round.</p><div id="statement"></div><button class="secondary" onclick="nextStatement()">Switch roles / next round →</button><div class="soft"><b>Speaking timer</b><div class="timer" id="timer5">04:00</div><button class="primary" onclick="start(5)">Start</button><button class="secondary" onclick="pause(5)">Pause</button><button class="secondary" onclick="reset(5)">Reset</button></div><h3>Peer feedback</h3><div id="peer"><label class="check"><input type="checkbox" onchange="peerScore()"> Used at least five banking terms</label><label class="check"><input type="checkbox" onchange="peerScore()"> Identified transactions correctly</label><label class="check"><input type="checkbox" onchange="peerScore()"> Explained the closing balance accurately</label><label class="check"><input type="checkbox" onchange="peerScore()"> Used clear professional language</label><label class="check"><input type="checkbox" onchange="peerScore()"> Answered the client’s questions without reading a script</label></div><div id="peerscore" class="feedback">0 / 5 criteria</div></div></section><section class="step-section " id="step-6"><div class="panel"><div class="heading"><div><div class="eyebrow">Final Reflection</div><h2>Banking Exit Ticket</h2></div><span class=time>5 min</span></div><p>Without looking at the vocabulary bank, complete the three prompts.</p><label>1. Recall three new banking terms.<textarea id="r1"></textarea></label><label>2. Explain the difference between a deposit and a withdrawal, or a checking and a savings account.<textarea id="r2"></textarea></label><label>3. Write one sentence you could use to explain account activity to a customer.<textarea id="r3"></textarea></label><button class="primary" onclick="finish()">Complete reflection</button><div id="finish" class="feedback" aria-live="polite"></div><div id="done" class="dark" hidden><h3>Day 1 Complete! 🎉</h3><p>You have completed Banking Essentials 1. Keep using your new vocabulary in real conversations.</p></div></div></section></main>
+<!-- Master bottom navigation: available on every lesson screen -->
+<div aria-label="Lesson navigation" class="master-bottom-nav no-print">
+<button disabled="" id="previous-section" onclick="switchStep(currentStep-1)" type="button">← Back</button>
+<span id="bottom-section-label" style="color:#54595f;font-size:14px;font-weight:500">Overview · 1 of 7</span>
+<button id="next-section" onclick="switchStep(currentStep+1)" type="button">Next →</button>
+</div>
+<!-- FOOTER -->
+<footer class="bg-[#2a2c2e] border-t border-[#54595f] text-slate-400 text-xs py-6 text-center no-print mt-auto">
+<div class="max-w-7xl mx-auto px-4">
+<p>10 Week English Program | Lesson 2.1.1: Banking Essentials 1 (CEFR A2-B1 Bridge)</p>
+<p class="text-slate-500 text-[10px] mt-1">Designed for interactive oral fluency and instructional efficiency.</p>
+</div>
+</footer>
+<script>const vocab=[["Bank account", "/bæŋk əˈkaʊnt/", "An arrangement with a bank to keep and manage money.", "Open a bank account", "I want to open a bank account."], ["Checking account", "/ˈtʃekɪŋ əˈkaʊnt/", "An account used for everyday payments.", "Open a checking account", "I use my checking account to pay rent."], ["Savings account", "/ˈseɪvɪŋz əˈkaʊnt/", "An account used to save money.", "Deposit into a savings account", "She deposits $150 into her savings account each month."], ["Account holder", "/əˈkaʊnt ˌhoʊldər/", "A person who owns a bank account.", "Verify the account holder", "The account holder can review the statement."], ["Debit card", "/ˈdebɪt kɑrd/", "A card used to spend money from a bank account.", "Pay with a debit card", "He paid for groceries with his debit card."], ["ATM", "/ˌeɪ tiː ˈem/", "A machine used for banking services such as withdrawing cash.", "Withdraw cash from an ATM", "I withdrew $60 from an ATM."], ["Deposit", "/dɪˈpɑzɪt/", "Money added to an account, or the action of adding it.", "Make a deposit", "She made a cash deposit yesterday."], ["Withdrawal", "/wɪðˈdrɔəl/", "Money taken out of an account.", "Make a withdrawal", "The customer made a withdrawal of $100."], ["Transfer", "/ˈtrænsfər/ (noun)", "Movement of money between accounts.", "Transfer funds between accounts", "I transferred $150 to savings."], ["Direct deposit", "/dəˈrekt dɪˈpɑzɪt/", "An electronic payment sent directly to an account.", "Set up direct deposit", "My employer pays me by direct deposit."], ["Paycheck", "/ˈpeɪtʃek/", "A payment received for work.", "Receive a paycheck", "I receive a paycheck every two weeks."], ["Transaction", "/trænˈzækʃən/", "An activity involving money, such as a payment or deposit.", "Make a transaction", "The statement shows every transaction."], ["Balance", "/ˈbæləns/", "The amount of money in an account at a given time.", "Check your account balance", "Your current balance is $850."], ["Bank statement", "/bæŋk ˈsteɪtmənt/", "A record of account activity during a period.", "Review a bank statement", "Let us review your bank statement."], ["Account number", "/əˈkaʊnt ˌnʌmbər/", "A number that identifies a bank account.", "Confirm an account number", "The account number ends in 4821."], ["Fee", "/fiː/", "An amount charged for a service.", "Charge a service fee", "The bank charged a $5 service fee."]];
+const $=id=>document.getElementById(id);let currentStep=0;const names=['Overview','Encounter','Clarify','Remember','Internalize','Fluent Use','Final Reflection'];function switchStep(n){currentStep=Math.max(0,Math.min(6,n));document.querySelectorAll('.step-section').forEach((s,i)=>s.classList.toggle('active',i===currentStep));document.querySelectorAll('.nav-tab').forEach((b,i)=>{b.classList.toggle('bg-brand-600',i===currentStep);b.setAttribute('aria-current',i===currentStep?'step':'false')});$('progress-bar').style.width=(currentStep+1)/7*100+'%';$('progress-track').setAttribute('aria-valuenow',currentStep+1);$('bottom-section-label').textContent=names[currentStep]+' · '+(currentStep+1)+' of 7';$('previous-section').disabled=currentStep===0;$('next-section').disabled=currentStep===6;window.scrollTo(0,0)}
+let mi=0,checking=850.75,saving=1600,logs=[];const missions=['Deposit $200 into your checking account.','Withdraw $75 from your checking account at the simulated ATM.','Check your savings account and enter its current balance.'];const tools=['Deposit','Withdraw','Accounts'];function bankMoney(n){return n.toLocaleString('en-US',{style:'currency',currency:'USD'})}function renderMission(){$('checkingbank').textContent=bankMoney(checking);$('savingbank').textContent=bankMoney(saving);$('totalbank').textContent=bankMoney(checking+saving);$('mission').innerHTML=mi===3?'<b>All three missions complete!</b><p>Explain aloud what happened to your checking balance and why your savings balance stayed the same.</p>':`<b>Mission ${mi+1} / 3</b><p>${missions[mi]}</p>`;$('banklog').innerHTML=logs.length?logs.map(x=>'<p>'+x+'</p>').join(''):'No new transactions.'}function resetMission(){mi=0;checking=850.75;saving=1600;logs=[];renderMission();$('toolinfo').textContent='Select a banking tool to begin.'}function chooseTool(i){if(mi===3)return;if(i!==mi){$('toolinfo').textContent='This tool does not match your current mission. Try another one.';return}let label=['Deposit amount','Withdrawal amount','Savings balance'][i];$('toolinfo').innerHTML=`<h3>${tools[i]}</h3><p>${i===2?'Savings account · ••9072: '+bankMoney(saving):'Account: Checking · ••4821'}</p><div class="portal-controls"><label>${label} ($) <input id="bankamount" type="number" min="0" step="0.01" placeholder="0.00"></label><button class="primary" onclick="submitBank(${i})">${i===2?'Check answer':'Confirm transaction'}</button></div><div id="bankfeedback" class="feedback"></div>`}function submitBank(i){if(i!==mi)return;let raw=$('bankamount').value,n=Number(raw),expected=[200,75,saving][i];if(!raw||n!==expected){$('bankfeedback').textContent='Check the mission and enter the correct amount.';return}if(i===0){checking+=n;logs.push('Deposit to checking: +'+bankMoney(n))}if(i===1){checking-=n;logs.push('ATM withdrawal from checking: −'+bankMoney(n))}mi++;renderMission();$('toolinfo').textContent=i===2?'Correct! Savings balance confirmed.':'Transaction successful. Your balance has been updated.'}$('tools').innerHTML=tools.map((t,i)=>`<button class="tile" onclick="chooseTool(${i})"><b>${t}</b></button>`).join('');resetMission();
+const groups=[['Banking Products & Access',0,6],['Money Movement',6,12],['Account Information',12,16]];$('vocab').innerHTML=groups.map(([name,a,b])=>`<h3>${name}</h3><div class="grid">${vocab.slice(a,b).map((v,i)=>`<button class="cardflip" aria-pressed="false" onclick="flip(this,${a+i})"><small>Tap to reveal</small><strong>${v[0]}</strong><small>${v[1]}</small></button>`).join('')}</div>`).join('');function flip(el,i){const v=vocab[i],on=el.classList.toggle('flipped');el.setAttribute('aria-pressed',on);el.innerHTML=on?`<strong>${v[0]}</strong><span>${v[2]}</span><small><b>${v[3]}</b></small><small>${v[4]}</small>`:`<small>Tap to reveal</small><strong>${v[0]}</strong><small>${v[1]}</small>`}
+const tx=[['Your employer sends $800 directly to your account.','+$800','direct deposit'],['You take $60 in cash from an ATM.','−$60','withdrawal'],['You move $150 from checking to savings.','−$150','transfer'],['You add $100 in cash to checking.','+$100','deposit'],['The bank charges $5 for account maintenance.','−$5','fee'],['You buy groceries using a card linked to your checking account.','','debit card'],['You review the document listing all account activity last month.','','bank statement'],['You identify the person who owns the account.','','account holder'],['You need the unique number identifying the account.','','account number'],['You keep money separate for a future goal.','','savings account']];function norm(s){return s.toLowerCase().trim().replace(/\s+/g,' ')}function renderTx(){$('detective').innerHTML=tx.map((t,i)=>`<div class="task"><p><b>${i+1}. ${t[0]}</b> <span style="float:right">${t[1]}</span></p><input id="tx${i}" aria-label="Transaction ${i+1}" placeholder="Type the banking term"><div id="tf${i}" class="feedback"></div></div>`).join('');$('txscore').textContent=''}function checkTx(){let n=0;tx.forEach((t,i)=>{let v=norm($('tx'+i).value),ok=v===t[2]||v===t[2]+'s'||(i===1&&v==='withdraw')||(i===4&&v==='service fee');n+=ok;let f=$('tf'+i);f.textContent=ok?'Correct!':v?'Try again: think about the movement or service.':'Enter an answer.';f.className='feedback '+(ok?'good':'bad')});$('txscore').textContent=n+'/'+tx.length+' correct'+(n===tx.length?' · Closing balance: $1,185.00':'')}
+const cloze=[['Set up ___ to receive your paycheck.','direct deposit'],['Review your ___ to see last month’s activity.','bank statement'],['Withdraw cash from an ___.','ATM'],['Check your account ___ before spending.','balance'],['Pay with a ___ card.','debit'],['The bank charged a service ___.','fee'],['Open a ___ account for everyday payments.','checking'],['Receive a ___ every two weeks for your work.','paycheck'],['Make a ___ to add cash to your account.','deposit'],['Make a ___ to take cash out.','withdrawal'],['___ funds between accounts.','Transfer'],['Every payment or deposit is a ___.','transaction']];let selected=[];function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}function renderCloze(){selected=Array(cloze.length).fill('');$('cloze').innerHTML=cloze.map((c,i)=>`<div class="task"><p>${i+1}. ${c[0]}</p><div>${shuffle(cloze.map(x=>x[1])).map(w=>`<button class="secondary" onclick="pick(${i},'${w}',this)">${w}</button>`).join('')}</div><div id="cf${i}" class="feedback"></div></div>`).join('');$('clozescore').textContent=''}function pick(i,w,b){selected[i]=w;b.parentElement.querySelectorAll('button').forEach(x=>x.className='secondary');b.className='primary';$('cf'+i).textContent='Selected: '+w}function checkCloze(){let n=0;cloze.forEach((c,i)=>{let ok=selected[i]===c[1];n+=ok;$('cf'+i).textContent=ok?'Correct!':'Try again.';$('cf'+i).className='feedback '+(ok?'good':'bad')});$('clozescore').textContent=n+'/'+cloze.length+' correct'}renderTx();renderCloze();
+const statements=[{name:'Alex Morgan',end:'4821',opening:450,rows:[['Dec 2','Payroll direct deposit',850],['Dec 3','ATM cash',-100],['Dec 4','Debit card grocery purchase',-75],['Dec 5','Transfer to savings',-20],['Dec 6','Maintenance fee',-5]],q:'I received my paycheck a few days ago, but my balance is lower than I expected. Can you explain what happened?'},{name:'Jamie Lee',end:'1934',opening:300,rows:[['Dec 2','Cash deposit',200],['Dec 3','Debit card purchase',-80],['Dec 4','ATM cash',-40],['Dec 5','Transfer from savings',100],['Dec 6','Service fee',-5]],q:'I added money to my account this week. Can you explain why my balance changed?'},{name:'Taylor Reed',end:'6208',opening:700,rows:[['Dec 2','Payroll direct deposit',600],['Dec 3','Debit card purchase',-120],['Dec 4','Transfer to savings',-200],['Dec 5','ATM cash',-50],['Dec 6','ATM fee',-3]],q:'Can you explain my account activity since my last paycheck?'}];statements.length=2;let si=0;const money=n=>'$'+Math.abs(n).toFixed(2);function renderStatement(){let s=statements[si],close=s.opening+s.rows.reduce((a,r)=>a+r[2],0);$('statement').innerHTML=`<div class="soft"><b>Round ${si+1}: Student ${si===0?"A":"B"} = Client · Student ${si===0?"B":"A"} = Bank representative</b></div><details class="task rolebox"><summary>Client card · open only if you are the client</summary><p>${s.q}</p><ol>${(si===0?["How much was my paycheck and how was it deposited?","How much cash did I withdraw?","How much did I transfer to savings?","Was there a fee? How much?","What is my current checking balance?"]:["How much did I deposit in cash?","How much did I spend using my debit card?","How much did I withdraw at the ATM?","Did I receive a transfer from savings?","What fee was charged and what is my current balance?"]).map(q=>"<li>"+q+"</li>").join("")}</ol><p>Ask follow-up questions if you need clarification.</p></details><details class="task rolebox"><summary>Banking portal · open only if you are the representative</summary><div class="eyebrow">Round ${si+1} of 2 · Everyday Bank</div><h3>Checking account statement</h3><div class="soft">Account holder: ${s.name} · ••${s.end}<div class="amount">${money(close)}</div>Closing balance</div><table><thead><tr><th>Date</th><th>Description</th><th class="num">Amount</th></tr></thead><tbody><tr><td>Dec 1</td><td>Opening balance</td><td class="num">${money(s.opening)}</td></tr>${s.rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="num">${r[2]<0?'−':'+'}${money(r[2])}</td></tr>`).join('')}</tbody></table><p><b>Answer the client’s questions using the statement.</b> Use at least five banking terms. Do not invent information.</p></details>`}function nextStatement(){si=(si+1)%2;renderStatement();reset(5);document.querySelectorAll('#peer input').forEach(x=>x.checked=false);peerScore()}function peerScore(){$('peerscore').textContent=document.querySelectorAll('#peer input:checked').length+' / 5 criteria'}renderStatement();const timers={4:{initial:720,left:720,id:null},5:{initial:240,left:240,id:null}};function showTimer(i){let s=timers[i].left;$('timer'+i).textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}function start(i){let t=timers[i];if(t.id||!t.left)return;let end=Date.now()+t.left*1000;t.id=setInterval(()=>{t.left=Math.max(0,Math.ceil((end-Date.now())/1000));showTimer(i);if(!t.left)pause(i)},200)}function pause(i){clearInterval(timers[i].id);timers[i].id=null}function reset(i){pause(i);timers[i].left=timers[i].initial;showTimer(i)}function finish(){let ok=['r1','r2','r3'].every(id=>$(id).value.trim());$('finish').textContent=ok?'Reflection complete.':'Please complete all three prompts.';$('done').hidden=!ok}switchStep(0);</script></body></html>
